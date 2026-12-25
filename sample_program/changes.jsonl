@@ -1,0 +1,19 @@
+{"date": "2026-11-20", "item": "R-01", "field": "residual", "from": null, "to": 20, "reason": "1 of 3 linked controls pass; not proven: AC-01, AC-02"}
+{"date": "2026-11-20", "item": "R-02", "field": "residual", "from": null, "to": 15, "reason": "2 of 4 linked controls pass; not proven: EP-01, IR-01"}
+{"date": "2026-11-20", "item": "R-03", "field": "residual", "from": null, "to": 16, "reason": "1 of 3 linked controls pass; not proven: AC-04, CM-02"}
+{"date": "2026-11-20", "item": "R-04", "field": "residual", "from": null, "to": 12, "reason": "1 of 2 linked controls pass; not proven: VM-01"}
+{"date": "2026-11-20", "item": "R-05", "field": "residual", "from": null, "to": 8, "reason": "1 of 2 linked controls pass; not proven: VN-01"}
+{"date": "2026-11-20", "item": "R-06", "field": "residual", "from": null, "to": 6, "reason": "1 of 2 linked controls pass; not proven: DP-02"}
+{"date": "2026-11-20", "item": "R-07", "field": "residual", "from": null, "to": 12, "reason": "1 of 4 linked controls pass; not proven: VN-01, AI-01, AI-03"}
+{"date": "2026-11-20", "item": "R-08", "field": "residual", "from": null, "to": 3, "reason": "3 of 3 linked controls pass"}
+{"date": "2026-11-20", "item": "T-001", "field": "status", "from": null, "to": "open", "reason": "FAIL: IAM-01: 5 exceptions in 105 tested; GWS-01: 3 exceptions in 103 tested; GWS-02: 1 exceptions in 4 tested"}
+{"date": "2026-11-20", "item": "T-002", "field": "status", "from": null, "to": "open", "reason": "FAIL: IAM-02: 4 exceptions in 8 tested; IAM-03: 4 exceptions in 105 tested"}
+{"date": "2026-11-20", "item": "T-003", "field": "status", "from": null, "to": "open", "reason": "FAIL: GCP-01: 3 exceptions in 11 tested; GCP-02: 2 exceptions in 4 tested"}
+{"date": "2026-11-20", "item": "T-004", "field": "status", "from": null, "to": "open", "reason": "FAIL: END-01: 4 exceptions in 102 tested; END-02: 3 exceptions in 102 tested"}
+{"date": "2026-11-20", "item": "T-005", "field": "status", "from": null, "to": "open", "reason": "FAIL: GWS-03: 3 exceptions in 31 tested"}
+{"date": "2026-11-20", "item": "T-006", "field": "status", "from": null, "to": "open", "reason": "FAIL: 6 high findings past their patch date"}
+{"date": "2026-11-20", "item": "T-007", "field": "status", "from": null, "to": "open", "reason": "STALE: last tested 2025-11-05, due every 365 days"}
+{"date": "2026-11-20", "item": "T-008", "field": "status", "from": null, "to": "open", "reason": "NOT_TESTED: no test result recorded"}
+{"date": "2026-11-20", "item": "T-009", "field": "status", "from": null, "to": "open", "reason": "STALE: last tested 2026-05-04, due every 180 days"}
+{"date": "2026-11-20", "item": "T-010", "field": "status", "from": null, "to": "open", "reason": "NOT_TESTED: no test result recorded"}
+{"date": "2026-11-20", "item": "T-011", "field": "status", "from": null, "to": "open", "reason": "NOT_TESTED: no test result recorded"}

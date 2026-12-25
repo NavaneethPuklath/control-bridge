@@ -1,0 +1,31 @@
+control,title,owner,status,evidence,iso27001,iso27701,iso42001,nistcsf,pcidss,soc2
+AC-01,Multi-factor authentication,Identity team,FAIL,Okta and Workspace exports,A.5.17; A.8.5,,,PR.AA-03,8.4.1; 8.4.2; 8.4.3,CC6.1
+AC-02,"Joiner, mover and leaver process",Identity team,FAIL,HR roster compared with Okta and Workspace,A.5.16; A.5.18; A.6.5,,,PR.AA-01,8.2.4; 8.2.5; 8.2.6,CC6.2; CC6.3
+AC-03,Least privilege and access review,Identity team,PASS,Signed access review,A.5.15; A.5.18; A.8.2; A.8.3,,,PR.AA-05,7.2.1; 7.2.2; 7.2.4,CC6.3
+AC-04,Cloud permission checks,Cloud team,FAIL,GCP IAM and key exports,A.5.17; A.5.23; A.8.2,,,PR.AA-01; PR.AA-05,7.2.2; 8.6.3,CC6.1; CC6.3
+EP-01,Endpoint protection,IT support,FAIL,Endpoint and EDR export,A.8.1; A.8.7,,,DE.CM-09; PR.PS-05,5.2.1; 5.3.2,CC6.8
+VN-01,Third-party application approval,Security engineering,FAIL,Workspace OAuth token export,A.5.23; A.8.19,,A.9.2; A.10.3,PR.PS-05; ID.RA-10,,CC9.2
+VN-02,Vendor risk management,GRC,PASS,Vendor register and reviews,A.5.19; A.5.20; A.5.21; A.5.22,7.2.6,A.10.2; A.10.3,GV.SC-01; GV.SC-04; GV.SC-05; GV.SC-06; GV.SC-07; DE.CM-06,12.8.1; 12.8.2; 12.8.4,CC9.2
+NW-01,Network segmentation,Network team,PASS,Rule review record,A.8.20; A.8.21; A.8.22,,,PR.IR-01,1.2.7; 1.3.1; 1.4.1,CC6.6
+NW-02,Penetration testing,Security engineering,PASS,Penetration test report,A.8.29,,,ID.IM-02,11.4.2; 11.4.3; 11.4.5,CC4.1
+VM-01,Vulnerability management,Security engineering,PASS,Scan and patch report,A.8.8,,,ID.RA-01; PR.PS-02,6.3.1; 6.3.3; 11.3.1; 11.3.2,CC7.1
+LG-01,Logging and monitoring,Security operations,PASS,Log source and alert review,A.8.15; A.8.16; A.8.17,,,PR.PS-04; DE.CM-01; DE.AE-02; DE.AE-03,10.2.1; 10.4.1; 10.5.1; 10.6.1; 11.5.1,CC7.2; CC7.3
+IR-01,Incident response,Security operations,STALE,Exercise record,A.5.24; A.5.25; A.5.26; A.5.27; A.5.28; A.6.8,,A.8.4,RS.MA-01; RS.MA-02; RS.MA-03; RS.CO-02; ID.IM-04,12.10.1; 12.10.2,CC7.4; CC7.5; CC2.3
+CM-01,Change management,Engineering,PASS,Sample of change tickets,A.8.31; A.8.32,,,ID.RA-07,6.5.1; 6.5.3,CC8.1
+CM-02,Secure configuration baseline,Cloud team,FAIL,Configuration scan,A.8.9,,,PR.PS-01,2.2.1,CC7.1
+SD-01,Secure development,Engineering,PASS,Training list and code review sample,A.8.4; A.8.25; A.8.26; A.8.28; A.8.29,,,PR.PS-06,6.2.2; 6.2.3; 6.2.4,CC8.1
+DP-01,Encryption and key management,Cloud team,PASS,Encryption configuration export,A.5.14; A.8.24,7.4.9; 8.4.3,,PR.DS-01; PR.DS-02,3.5.1; 3.6.1; 4.2.1,CC6.1; CC6.7
+DP-02,Retention and disposal,Privacy,STALE,Deletion job log,A.7.10; A.7.14; A.8.10,7.4.5; 7.4.7; 7.4.8; 8.4.2,,ID.AM-08,3.2.1; 9.4.7,C1.2; CC6.5
+DP-03,Data inventory and classification,Privacy,PASS,Data map,A.5.12; A.5.13; A.5.34,7.2.1; 7.2.8; 8.2.6,,ID.AM-07,,C1.1
+PR-01,Privacy requests,Privacy,PASS,Request log,A.5.34,7.3.1; 7.3.6; 7.3.8; 7.3.9; 8.3.1,,,,
+PR-02,Privacy impact assessment,Privacy,PASS,Completed assessments,A.5.34,7.2.2; 7.2.5; 7.4.1; 7.4.2,,,,
+AI-01,AI system inventory and impact assessment,GRC,NOT_TESTED,AI inventory,,,A.4.2; A.4.3; A.4.4; A.5.2; A.5.3; A.5.4,,,
+AI-02,AI policy and responsible use,GRC,PASS,Approved AI policy,,,A.2.2; A.2.3; A.2.4; A.3.2; A.3.3; A.9.2; A.9.4,,,
+AI-03,AI monitoring and logging,Engineering,NOT_TESTED,Validation and log sample,,,A.6.2.4; A.6.2.6; A.6.2.8,,,
+GV-01,Security policies,GRC,PASS,Policy approval record,A.5.1; A.5.4; A.5.36; A.5.37,,,GV.PO-01; GV.PO-02,12.1.1,CC2.2; CC5.3
+GV-02,Risk assessment,GRC,PASS,Risk register,A.5.7,,,GV.RM-06; ID.RA-03; ID.RA-04; ID.RA-05; ID.RA-06,12.3.1,CC3.1; CC3.2; CC3.4; CC5.1
+GV-03,Internal audit and corrective action,GRC,PASS,Audit report and action log,A.5.35; A.5.36,8.2.5,,GV.OV-03; ID.IM-01,,CC4.1; CC4.2
+HR-01,Screening and security training,People team,PASS,Training completion report,A.6.1; A.6.3,,,GV.RR-04; PR.AT-01; PR.AT-02,12.6.1; 12.7.1,CC1.4
+AM-01,Asset inventory,IT support,PASS,Asset inventory export,A.5.9; A.5.11,,,ID.AM-01; ID.AM-02,12.5.1,CC6.1
+BC-01,Backup and recovery,Cloud team,PASS,Restore test record,A.5.29; A.5.30; A.8.13,,,PR.DS-11; RC.RP-03; RC.RP-05,,A1.2; A1.3; CC9.1
+PH-01,Physical access,Facilities,PASS,Badge log review,A.7.1; A.7.2; A.7.3; A.7.4,,,PR.AA-06; DE.CM-02,9.2.1,CC6.4

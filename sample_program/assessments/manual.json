@@ -1,0 +1,146 @@
+[
+  {
+    "control": "AC-03",
+    "date": "2026-09-14",
+    "result": "PASS",
+    "note": "Access review signed by all 9 managers"
+  },
+  {
+    "control": "VN-02",
+    "date": "2026-04-02",
+    "result": "PASS",
+    "note": "31 of 31 vendors reviewed"
+  },
+  {
+    "control": "NW-01",
+    "date": "2026-10-08",
+    "result": "PASS",
+    "note": "Rule review complete, 14 unused rules removed"
+  },
+  {
+    "control": "NW-02",
+    "date": "2026-06-19",
+    "result": "PASS",
+    "note": "Report received, segmentation test passed"
+  },
+  {
+    "control": "VM-01",
+    "date": "2026-11-10",
+    "result": "FAIL",
+    "note": "6 high findings past their patch date"
+  },
+  {
+    "control": "VM-01",
+    "date": "2026-12-15",
+    "result": "PASS",
+    "note": "All high findings patched on time"
+  },
+  {
+    "control": "LG-01",
+    "date": "2026-11-02",
+    "result": "PASS",
+    "note": "Alert review sample of 25 complete"
+  },
+  {
+    "control": "IR-01",
+    "date": "2025-11-05",
+    "result": "PASS",
+    "note": "Tabletop exercise held"
+  },
+  {
+    "control": "CM-01",
+    "date": "2026-10-21",
+    "result": "PASS",
+    "note": "25 of 25 sampled changes approved"
+  },
+  {
+    "control": "CM-02",
+    "date": "2026-11-30",
+    "result": "FAIL",
+    "note": "Scan shows 2 hosts off baseline"
+  },
+  {
+    "control": "SD-01",
+    "date": "2026-05-12",
+    "result": "PASS",
+    "note": "Training and review sample complete"
+  },
+  {
+    "control": "DP-01",
+    "date": "2026-08-27",
+    "result": "PASS",
+    "note": "Encryption on for all data stores"
+  },
+  {
+    "control": "DP-02",
+    "date": "2026-05-04",
+    "result": "PASS",
+    "note": "Deletion job log reviewed"
+  },
+  {
+    "control": "DP-03",
+    "date": "2026-03-18",
+    "result": "PASS",
+    "note": "Data map approved"
+  },
+  {
+    "control": "PR-01",
+    "date": "2026-11-16",
+    "result": "PASS",
+    "note": "18 of 18 requests answered on time"
+  },
+  {
+    "control": "PR-02",
+    "date": "2026-09-29",
+    "result": "PASS",
+    "note": "4 assessments complete"
+  },
+  {
+    "control": "AI-02",
+    "date": "2026-08-03",
+    "result": "PASS",
+    "note": "AI policy approved"
+  },
+  {
+    "control": "GV-01",
+    "date": "2026-02-11",
+    "result": "PASS",
+    "note": "Policies approved"
+  },
+  {
+    "control": "GV-02",
+    "date": "2026-10-15",
+    "result": "PASS",
+    "note": "Quarterly review held"
+  },
+  {
+    "control": "GV-03",
+    "date": "2026-07-22",
+    "result": "PASS",
+    "note": "Internal audit report issued"
+  },
+  {
+    "control": "HR-01",
+    "date": "2026-06-30",
+    "result": "PASS",
+    "note": "97% training completion, above the 95% target"
+  },
+  {
+    "control": "AM-01",
+    "date": "2026-10-28",
+    "result": "PASS",
+    "note": "Inventory reconciled"
+  },
+  {
+    "control": "BC-01",
+    "date": "2026-09-08",
+    "result": "PASS",
+    "note": "Restore test met the target"
+  },
+  {
+    "control": "PH-01",
+    "date": "2026-08-19",
+    "result": "PASS",
+    "note": "Badge logs reviewed"
+  }
+]

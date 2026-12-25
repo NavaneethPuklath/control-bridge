@@ -1,0 +1,129 @@
+[
+  {
+    "id": "R-01",
+    "title": "Stolen credentials give an attacker access",
+    "owner": "Identity team",
+    "likelihood": 4,
+    "impact": 5,
+    "controls": [
+      "AC-01",
+      "AC-02",
+      "LG-01"
+    ],
+    "inherent": 20,
+    "residual": 20,
+    "rating": "high",
+    "reason": "1 of 3 linked controls pass; not proven: AC-01, AC-02"
+  },
+  {
+    "id": "R-02",
+    "title": "Ransomware spreads between network segments",
+    "owner": "Security operations",
+    "likelihood": 4,
+    "impact": 5,
+    "controls": [
+      "NW-01",
+      "EP-01",
+      "BC-01",
+      "IR-01"
+    ],
+    "inherent": 20,
+    "residual": 15,
+    "rating": "high",
+    "reason": "2 of 4 linked controls pass; not proven: EP-01, IR-01"
+  },
+  {
+    "id": "R-03",
+    "title": "Public or excessive cloud access exposes data",
+    "owner": "Cloud team",
+    "likelihood": 4,
+    "impact": 4,
+    "controls": [
+      "AC-04",
+      "CM-02",
+      "DP-01"
+    ],
+    "inherent": 16,
+    "residual": 16,
+    "rating": "high",
+    "reason": "1 of 3 linked controls pass; not proven: AC-04, CM-02"
+  },
+  {
+    "id": "R-04",
+    "title": "Known vulnerability is exploited before patching",
+    "owner": "Security engineering",
+    "likelihood": 4,
+    "impact": 4,
+    "controls": [
+      "VM-01",
+      "NW-02"
+    ],
+    "inherent": 16,
+    "residual": 12,
+    "rating": "medium",
+    "reason": "1 of 2 linked controls pass; not proven: VM-01"
+  },
+  {
+    "id": "R-05",
+    "title": "Vendor breach exposes customer data",
+    "owner": "GRC",
+    "likelihood": 3,
+    "impact": 4,
+    "controls": [
+      "VN-01",
+      "VN-02"
+    ],
+    "inherent": 12,
+    "residual": 8,
+    "rating": "medium",
+    "reason": "1 of 2 linked controls pass; not proven: VN-01"
+  },
+  {
+    "id": "R-06",
+    "title": "Personal data kept too long",
+    "owner": "Privacy",
+    "likelihood": 3,
+    "impact": 3,
+    "controls": [
+      "DP-02",
+      "DP-03"
+    ],
+    "inherent": 9,
+    "residual": 6,
+    "rating": "low",
+    "reason": "1 of 2 linked controls pass; not proven: DP-02"
+  },
+  {
+    "id": "R-07",
+    "title": "AI tool used with sensitive data and no review",
+    "owner": "GRC",
+    "likelihood": 4,
+    "impact": 3,
+    "controls": [
+      "VN-01",
+      "AI-01",
+      "AI-02",
+      "AI-03"
+    ],
+    "inherent": 12,
+    "residual": 12,
+    "rating": "medium",
+    "reason": "1 of 4 linked controls pass; not proven: VN-01, AI-01, AI-03"
+  },
+  {
+    "id": "R-08",
+    "title": "Audit finding from missing evidence",
+    "owner": "GRC",
+    "likelihood": 3,
+    "impact": 3,
+    "controls": [
+      "GV-01",
+      "GV-02",
+      "GV-03"
+    ],
+    "inherent": 9,
+    "residual": 3,
+    "rating": "low",
+    "reason": "3 of 3 linked controls pass"
+  }
+]

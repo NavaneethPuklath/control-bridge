@@ -1,0 +1,39 @@
+# SOC 2 | Trust Services Criteria 2017 (2022 points of focus): Security, Availability, Confidentiality
+CC1.1 | Leadership shows commitment to integrity and ethical values
+CC1.2 | Board oversees internal control independently of management
+CC1.3 | Reporting lines, authority and responsibility are defined
+CC1.4 | Competent people are hired, screened, trained and retained
+CC1.5 | People are held accountable for internal control duties
+CC2.1 | Quality information supports internal control
+CC2.2 | Security objectives, policies and responsibilities are communicated internally
+CC2.3 | Security matters are communicated with customers, vendors and other external parties
+CC3.1 | Objectives are clear enough to identify and assess risk
+CC3.2 | Risks to objectives are identified, analyzed and managed in a risk assessment
+CC3.3 | Fraud potential is considered when assessing risk
+CC3.4 | Changes that could affect internal control are identified and assessed
+CC4.1 | Controls are evaluated on an ongoing or periodic basis, including internal audit
+CC4.2 | Control deficiencies are reported and corrected on time
+CC5.1 | Control activities are chosen to reduce risk
+CC5.2 | General technology controls are chosen and developed
+CC5.3 | Policies and procedures put control activities in place
+CC6.1 | Logical access security protects information assets, including authentication and encryption
+CC6.2 | User accounts are registered, authorized and removed when no longer needed
+CC6.3 | Access is role based, least privilege, and modified or removed as duties change
+CC6.4 | Physical access to facilities and assets is restricted
+CC6.5 | Data is made unreadable before physical assets are disposed of
+CC6.6 | Boundary protection guards against threats from outside the system, including firewalls and segmentation
+CC6.7 | Data transmission, movement and removable media are restricted and encrypted
+CC6.8 | Unauthorized or malicious software is prevented or detected on endpoints
+CC7.1 | Configuration changes and newly found vulnerabilities are detected through scanning
+CC7.2 | System components are monitored for anomalies that suggest security events
+CC7.3 | Security events are evaluated to decide whether they are incidents
+CC7.4 | Security incidents are handled through a defined response program
+CC7.5 | The organization recovers from security incidents
+CC8.1 | Changes to software and infrastructure are authorized, tested, approved and implemented
+CC9.1 | Risks from business disruption are mitigated
+CC9.2 | Vendor and business partner risk is assessed and managed
+A1.1 | Capacity is monitored and managed to meet availability needs
+A1.2 | Environmental protection, backups and recovery infrastructure are maintained
+A1.3 | Recovery plan procedures are tested
+C1.1 | Confidential information is identified and protected
+C1.2 | Confidential information is disposed of when no longer needed

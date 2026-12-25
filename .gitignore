@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# never commit a real program or its reports
+/program/
+/out/

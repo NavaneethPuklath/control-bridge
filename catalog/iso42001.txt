@@ -1,0 +1,39 @@
+# ISO/IEC 42001 | 2023, Annex A
+A.2.2 | AI policy documented
+A.2.3 | AI policy aligned with other policies
+A.2.4 | AI policy reviewed
+A.3.2 | AI roles and responsibilities assigned
+A.3.3 | Way to report concerns about AI
+A.4.2 | Resources used by AI systems documented
+A.4.3 | Data used by AI systems documented
+A.4.4 | Tools used by AI systems documented
+A.4.5 | Computing resources for AI documented
+A.4.6 | Skills needed for AI documented
+A.5.2 | AI impact assessment process set up
+A.5.3 | AI impact assessments documented
+A.5.4 | Impact of AI on individuals and groups assessed
+A.5.5 | Impact of AI on society assessed
+A.6.1.2 | Objectives for responsible AI development set
+A.6.1.3 | Process for responsible AI design and development
+A.6.2.2 | AI system requirements specified
+A.6.2.3 | AI design and development documented
+A.6.2.4 | AI systems verified and validated
+A.6.2.5 | AI deployment planned
+A.6.2.6 | AI systems monitored in operation
+A.6.2.7 | AI technical documentation provided
+A.6.2.8 | AI event logs recorded
+A.7.2 | Data management for AI development
+A.7.3 | Acquisition of AI data documented
+A.7.4 | Quality of AI data defined and met
+A.7.5 | Provenance of AI data recorded
+A.7.6 | Preparation of AI data defined
+A.8.2 | Information for users of AI systems provided
+A.8.3 | Outside parties can report harm from AI
+A.8.4 | AI incidents communicated to users
+A.8.5 | AI information shared with interested parties
+A.9.2 | Process for responsible use of AI
+A.9.3 | Objectives for responsible use of AI
+A.9.4 | AI used only as intended
+A.10.2 | AI responsibilities shared out with third parties
+A.10.3 | AI suppliers checked for responsible practice
+A.10.4 | Customer needs considered in responsible AI

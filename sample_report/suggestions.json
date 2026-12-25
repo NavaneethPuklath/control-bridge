@@ -1,0 +1,212 @@
+[
+  {
+    "framework": "iso42001",
+    "requirement": "A.5.5",
+    "summary": "Impact of AI on society assessed",
+    "control": "AI-01",
+    "score": 0.46
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.9.3",
+    "summary": "Objectives for responsible use of AI",
+    "control": "AI-02",
+    "score": 0.43
+  },
+  {
+    "framework": "nistcsf",
+    "requirement": "RC.RP-01",
+    "summary": "The recovery portion of the incident response plan is executed once initiated from the incident response process",
+    "control": "IR-01",
+    "score": 0.37
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.5.5",
+    "summary": "Impact of AI on society assessed",
+    "control": "PR-02",
+    "score": 0.32
+  },
+  {
+    "framework": "soc2",
+    "requirement": "CC1.2",
+    "summary": "Board oversees internal control independently of management",
+    "control": "GV-03",
+    "score": 0.28
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.33",
+    "summary": "Test data protected",
+    "control": "NW-02",
+    "score": 0.26
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "8.5.4",
+    "summary": "Customer notified of disclosure requests",
+    "control": "PR-01",
+    "score": 0.26
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "7.3.3",
+    "summary": "Privacy notice given to individuals",
+    "control": "PR-01",
+    "score": 0.25
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.6.2.2",
+    "summary": "AI system requirements specified",
+    "control": "AI-01",
+    "score": 0.24
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.7.5",
+    "summary": "Provenance of AI data recorded",
+    "control": "AI-03",
+    "score": 0.24
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.8.2",
+    "summary": "Information for users of AI systems provided",
+    "control": "AI-01",
+    "score": 0.24
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.9.3",
+    "summary": "Objectives for responsible use of AI",
+    "control": "AI-01",
+    "score": 0.24
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.18",
+    "summary": "Privileged utility programs restricted",
+    "control": "AC-03",
+    "score": 0.23
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.34",
+    "summary": "Audit testing planned so systems are not disrupted",
+    "control": "NW-02",
+    "score": 0.23
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "7.4.3",
+    "summary": "Personal data kept accurate",
+    "control": "DP-03",
+    "score": 0.23
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.5.5",
+    "summary": "Impact of AI on society assessed",
+    "control": "GV-02",
+    "score": 0.23
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.6",
+    "summary": "Capacity monitored",
+    "control": "AI-03",
+    "score": 0.22
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.33",
+    "summary": "Test data protected",
+    "control": "DP-01",
+    "score": 0.22
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "7.4.6",
+    "summary": "Temporary files with personal data deleted",
+    "control": "DP-02",
+    "score": 0.22
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "7.5.3",
+    "summary": "Transfers of personal data recorded",
+    "control": "DP-03",
+    "score": 0.22
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "8.5.5",
+    "summary": "Requests without legal basis rejected",
+    "control": "PR-01",
+    "score": 0.22
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.7.5",
+    "summary": "Provenance of AI data recorded",
+    "control": "DP-03",
+    "score": 0.22
+  },
+  {
+    "framework": "iso27701",
+    "requirement": "8.5.8",
+    "summary": "Customer told of subcontractor changes",
+    "control": "CM-01",
+    "score": 0.21
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.7.2",
+    "summary": "Data management for AI development",
+    "control": "AI-01",
+    "score": 0.21
+  },
+  {
+    "framework": "nistcsf",
+    "requirement": "GV.SC-08",
+    "summary": "Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",
+    "control": "IR-01",
+    "score": 0.21
+  },
+  {
+    "framework": "nistcsf",
+    "requirement": "RC.CO-03",
+    "summary": "Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders",
+    "control": "BC-01",
+    "score": 0.21
+  },
+  {
+    "framework": "iso27001",
+    "requirement": "A.8.34",
+    "summary": "Audit testing planned so systems are not disrupted",
+    "control": "GV-03",
+    "score": 0.2
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.6.2.2",
+    "summary": "AI system requirements specified",
+    "control": "AI-03",
+    "score": 0.2
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.8.2",
+    "summary": "Information for users of AI systems provided",
+    "control": "AI-03",
+    "score": 0.2
+  },
+  {
+    "framework": "iso42001",
+    "requirement": "A.10.4",
+    "summary": "Customer needs considered in responsible AI",
+    "control": "AI-02",
+    "score": 0.2
+  }
+]

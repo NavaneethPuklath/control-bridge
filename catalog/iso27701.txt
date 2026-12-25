@@ -1,0 +1,50 @@
+# ISO/IEC 27701 | 2019, clause 7 (controllers) and clause 8 (processors). The 2025 edition renumbers these.
+7.2.1 | Purposes for processing personal data documented
+7.2.2 | Lawful basis for processing identified
+7.2.3 | When and how consent is obtained decided
+7.2.4 | Consent obtained and recorded
+7.2.5 | Privacy impact assessment performed
+7.2.6 | Contracts in place with processors of personal data
+7.2.7 | Joint controller roles agreed
+7.2.8 | Records of processing kept
+7.3.1 | Obligations to individuals identified and met
+7.3.2 | Information to give individuals decided
+7.3.3 | Privacy notice given to individuals
+7.3.4 | Way to change or withdraw consent
+7.3.5 | Way to object to processing
+7.3.6 | Access, correction and erasure of personal data
+7.3.7 | Third parties told of changes, withdrawals and objections
+7.3.8 | Copy of personal data provided
+7.3.9 | Requests from individuals handled
+7.3.10 | Obligations for automated decisions identified
+7.4.1 | Collection limited to what is needed
+7.4.2 | Processing limited to the stated purpose
+7.4.3 | Personal data kept accurate
+7.4.4 | Data minimization objectives set
+7.4.5 | Personal data de-identified or deleted after processing
+7.4.6 | Temporary files with personal data deleted
+7.4.7 | Personal data kept no longer than needed
+7.4.8 | Personal data disposed of by procedure
+7.4.9 | Personal data protected in transmission
+7.5.1 | Basis for cross-border transfers identified
+7.5.2 | Transfer countries listed
+7.5.3 | Transfers of personal data recorded
+7.5.4 | Disclosures to third parties recorded
+8.2.1 | Customer agreement covers processor duties
+8.2.2 | Processing only for the customer's purposes
+8.2.3 | No marketing use without consent
+8.2.4 | Customer told if an instruction breaks the law
+8.2.5 | Customer given what it needs to show compliance
+8.2.6 | Processor keeps records of processing
+8.3.1 | Customer helped to meet obligations to individuals
+8.4.1 | Temporary files deleted by the processor
+8.4.2 | Personal data returned, transferred or disposed of
+8.4.3 | Transmission protected by the processor
+8.5.1 | Customer told the basis for transfers
+8.5.2 | Transfer countries listed for the customer
+8.5.3 | Disclosures recorded by the processor
+8.5.4 | Customer notified of disclosure requests
+8.5.5 | Requests without legal basis rejected
+8.5.6 | Subcontractors disclosed to the customer
+8.5.7 | Subcontractors engaged only as the contract allows
+8.5.8 | Customer told of subcontractor changes

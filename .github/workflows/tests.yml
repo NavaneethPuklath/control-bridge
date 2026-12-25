@@ -1,0 +1,32 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Read test results straight from EvidenceGuard
+        run: |
+          git clone --depth 1 https://github.com/NavaneethPuklath/evidence-guard.git "$RUNNER_TEMP/eg"
+          cp -R sample_program "$RUNNER_TEMP/program"
+          (cd "$RUNNER_TEMP/eg" && python -m evidenceguard collect sample_data --out "$RUNNER_TEMP/evidence" --as-of 2026-12-23)
+          cp "$RUNNER_TEMP/evidence/results.json" "$RUNNER_TEMP/program/assessments/automated/2026-12-23.json"
+          python -m controlbridge update "$RUNNER_TEMP/program" --as-of 2026-12-23 --apply
+      - name: Compare the CSF list with NIST's copy
+        continue-on-error: true
+        run: python -m controlbridge csf --check

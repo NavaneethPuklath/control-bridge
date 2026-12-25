@@ -1,0 +1,101 @@
+[
+  {
+    "id": "T-001",
+    "control": "AC-01",
+    "owner": "Identity team",
+    "opened": "2026-11-20",
+    "due": "2026-11-27",
+    "status": "open",
+    "why": "FAIL: IAM-01: 5 exceptions in 105 tested; GWS-01: 3 exceptions in 103 tested; GWS-02: 1 exceptions in 4 tested"
+  },
+  {
+    "id": "T-002",
+    "control": "AC-02",
+    "owner": "Identity team",
+    "opened": "2026-11-20",
+    "due": "2026-11-27",
+    "status": "open",
+    "why": "FAIL: IAM-02: 4 exceptions in 8 tested; IAM-03: 4 exceptions in 105 tested"
+  },
+  {
+    "id": "T-003",
+    "control": "AC-04",
+    "owner": "Cloud team",
+    "opened": "2026-11-20",
+    "due": "2026-11-27",
+    "status": "open",
+    "why": "FAIL: GCP-01: 3 exceptions in 11 tested; GCP-02: 2 exceptions in 4 tested"
+  },
+  {
+    "id": "T-004",
+    "control": "EP-01",
+    "owner": "IT support",
+    "opened": "2026-11-20",
+    "due": "2026-12-20",
+    "status": "open",
+    "why": "FAIL: END-01: 4 exceptions in 102 tested; END-02: 3 exceptions in 102 tested"
+  },
+  {
+    "id": "T-005",
+    "control": "VN-01",
+    "owner": "Security engineering",
+    "opened": "2026-11-20",
+    "due": "2026-12-20",
+    "status": "open",
+    "why": "FAIL: GWS-03: 3 exceptions in 31 tested"
+  },
+  {
+    "id": "T-006",
+    "control": "VM-01",
+    "owner": "Security engineering",
+    "opened": "2026-11-20",
+    "due": "2026-12-20",
+    "status": "open",
+    "why": "FAIL: 6 high findings past their patch date"
+  },
+  {
+    "id": "T-007",
+    "control": "IR-01",
+    "owner": "Security operations",
+    "opened": "2026-11-20",
+    "due": "2026-12-20",
+    "status": "open",
+    "why": "STALE: last tested 2025-11-05, due every 365 days"
+  },
+  {
+    "id": "T-008",
+    "control": "CM-02",
+    "owner": "Cloud team",
+    "opened": "2026-11-20",
+    "due": "2027-01-19",
+    "status": "open",
+    "why": "NOT_TESTED: no test result recorded"
+  },
+  {
+    "id": "T-009",
+    "control": "DP-02",
+    "owner": "Privacy",
+    "opened": "2026-11-20",
+    "due": "2027-01-19",
+    "status": "open",
+    "why": "STALE: last tested 2026-05-04, due every 180 days"
+  },
+  {
+    "id": "T-010",
+    "control": "AI-01",
+    "owner": "GRC",
+    "opened": "2026-11-20",
+    "due": "2027-01-19",
+    "status": "open",
+    "why": "NOT_TESTED: no test result recorded"
+  },
+  {
+    "id": "T-011",
+    "control": "AI-03",
+    "owner": "Engineering",
+    "opened": "2026-11-20",
+    "due": "2027-01-19",
+    "status": "open",
+    "why": "NOT_TESTED: no test result recorded"
+  }
+]

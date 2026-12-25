@@ -1,0 +1,94 @@
+# ISO/IEC 27001 | 2022, Annex A
+A.5.1 | Security policies approved, published and reviewed
+A.5.2 | Security roles and responsibilities assigned
+A.5.3 | Conflicting duties separated
+A.5.4 | Managers require staff to follow security policy
+A.5.5 | Contact with authorities maintained
+A.5.6 | Contact with security interest groups maintained
+A.5.7 | Threat intelligence collected and analyzed
+A.5.8 | Security built into project management
+A.5.9 | Inventory of information and other assets with owners
+A.5.10 | Acceptable use rules for information and assets
+A.5.11 | Assets returned when people leave
+A.5.12 | Information classified by sensitivity
+A.5.13 | Information labelled by classification
+A.5.14 | Rules protect information transfer
+A.5.15 | Rules control physical and logical access
+A.5.16 | Identity lifecycle managed from creation to removal
+A.5.17 | Passwords and other authentication secrets managed
+A.5.18 | Access rights granted, reviewed, modified and removed
+A.5.19 | Supplier security risk managed
+A.5.20 | Security requirements in supplier agreements
+A.5.21 | Security risk in the technology supply chain managed
+A.5.22 | Supplier services monitored and reviewed
+A.5.23 | Security of cloud services managed
+A.5.24 | Incident response planned and prepared
+A.5.25 | Security events assessed and classified as incidents
+A.5.26 | Security incidents responded to by procedure
+A.5.27 | Lessons from incidents improve controls
+A.5.28 | Incident evidence collected and preserved
+A.5.29 | Security maintained during disruption
+A.5.30 | Technology ready for business continuity, with recovery tested
+A.5.31 | Legal, regulatory and contract requirements identified
+A.5.32 | Intellectual property rights protected
+A.5.33 | Records protected from loss and tampering
+A.5.34 | Privacy and personal data protected
+A.5.35 | Security reviewed independently
+A.5.36 | Compliance with security policies and standards reviewed
+A.5.37 | Operating procedures documented
+A.6.1 | Background screening of candidates
+A.6.2 | Security duties in employment terms
+A.6.3 | Security awareness, education and training
+A.6.4 | Disciplinary process for policy violations
+A.6.5 | Security duties after employment ends or changes
+A.6.6 | Confidentiality agreements signed
+A.6.7 | Remote work secured
+A.6.8 | People can report security events
+A.7.1 | Physical security perimeters defined
+A.7.2 | Physical entry controlled
+A.7.3 | Offices and facilities secured
+A.7.4 | Premises monitored for unauthorized physical access
+A.7.5 | Protection from physical and environmental threats
+A.7.6 | Rules for working in secure areas
+A.7.7 | Clear desk and clear screen rules
+A.7.8 | Equipment sited safely
+A.7.9 | Off-site assets protected
+A.7.10 | Storage media managed through its life
+A.7.11 | Protection from power and utility failure
+A.7.12 | Cabling protected
+A.7.13 | Equipment maintained
+A.7.14 | Data removed before equipment is disposed of or reused
+A.8.1 | User endpoint devices protected
+A.8.2 | Privileged access restricted and managed
+A.8.3 | Access to information and applications restricted
+A.8.4 | Source code access managed
+A.8.5 | Secure authentication, such as multi-factor
+A.8.6 | Capacity monitored
+A.8.7 | Protection from malware
+A.8.8 | Technical vulnerabilities identified and fixed
+A.8.9 | Secure configurations defined, monitored and reviewed
+A.8.10 | Information deleted when no longer needed
+A.8.11 | Data masked
+A.8.12 | Data leakage prevented
+A.8.13 | Backups kept and tested
+A.8.14 | Redundant processing facilities
+A.8.15 | Activity logs produced, stored, protected and analyzed
+A.8.16 | Networks, systems and applications monitored for anomalies
+A.8.17 | Clocks synchronized
+A.8.18 | Privileged utility programs restricted
+A.8.19 | Software installation on production systems controlled
+A.8.20 | Networks and network devices secured
+A.8.21 | Network services secured
+A.8.22 | Networks segregated
+A.8.23 | Access to external websites filtered
+A.8.24 | Cryptography and encryption keys managed
+A.8.25 | Secure development life cycle rules
+A.8.26 | Application security requirements defined
+A.8.27 | Secure architecture and engineering principles
+A.8.28 | Secure coding practiced
+A.8.29 | Security tested in development and acceptance
+A.8.30 | Outsourced development supervised
+A.8.31 | Development, test and production environments separated
+A.8.32 | Changes to systems follow change management
+A.8.33 | Test data protected
+A.8.34 | Audit testing planned so systems are not disrupted
